@@ -21,24 +21,3 @@ jobs:
         run: pytest -v
       - name: Run the example from the brief
         run: name-sorter ./unsorted-names-list.txt && cat sorted-names-list.txt
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
